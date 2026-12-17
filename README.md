@@ -15,9 +15,9 @@ Building modern digital experiences with clean code, thoughtful design, and scal
 
 <br/>
 
-<a href="mailto:badarakhiyakeval@gmail.com">
+<!-- <a href="mailto:badarakhiyakeval@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+</a> -->
 <img src="https://komarev.com/ghpvc/?username=Keval9247&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
@@ -134,13 +134,13 @@ I believe great development is not just about writing code — it's about solvin
 
 ## 📬 Get In Touch
 
-<div align="center">
+<!-- <div align="center"> -->
 
 **Have an interesting idea or technical challenge? Let's connect.**
 
-<a href="mailto:badarakhiyakeval@gmail.com">
+<!-- <a href="mailto:badarakhiyakeval@gmail.com">
   <img src="https://img.shields.io/badge/badarakhiyakeval%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Keval" />
-</a>
+</a> -->
 
 <br/><br/>
 
